@@ -1,0 +1,293 @@
+========== QCN6122 DRIVER MATCH ==========
+./target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:161:		compatible = "qcom,qcn6122-wifi";
+./target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:210:		compatible = "qcom,qcn6122-wifi";
+./target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:442:	qcom,userpd-subsys-name = "q6v5_wcss_userpd1";
+./target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:461:	qcom,userpd-subsys-name = "q6v5_wcss_userpd3";
+./target/linux/qualcommax/dts/ipq5018-mr2000.dts:187:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+./target/linux/qualcommax/dts/ipq5018-rax3000q.dts:351:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+./target/linux/qualcommax/dts/ipq5018-dr5018s.dts:387:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+./target/linux/qualcommax/dts/ipq5018-dr5018s.dts:397:	qcom,userpd-subsys-name = "q6v5_wcss_userpd3";
+./target/linux/qualcommax/dts/ipq5000-rax3000q.dts:487:	qcom,userpd-subsys-name = "q6v5_wcss_userpd1";
+./target/linux/qualcommax/dts/ipq5000-rax3000q.dts:507:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+./target/linux/qualcommax/dts/ipq5018-re700x.dts:301:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+./.github/workflows/rax3000q-qcn6122-check.yml:38:              'qcom,qcn6122-wifi|ATH11K_HW_QCN6122|qcom,userpd|q6v5_wcss_pd2' \
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:94:+	case ATH11K_HW_QCN6122_HW10:
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:103:+	case ATH11K_HW_QCN6122_HW10:
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:33:+	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 ? \
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-958-ath11k-add-the-rx_desc-ops-999-233-left-out-of-ipq5018_ops.patch:25:ATH11K_HW_QCN6122_HW10, so on a 512M build every radio on the SoC dies;
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:42:+		ab->hw_rev == ATH11K_HW_QCN6122_HW10);
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:419: 		ab->hw_rev == ATH11K_HW_QCN6122_HW10);
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:567:-	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 ? \
+./package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:586:+	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 && \
+./package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:42:+	case ATH11K_HW_QCN6122_HW10:
+./package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:72:+	case ATH11K_HW_QCN6122_HW10:
+./package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:42:+	{ .compatible = "qcom,qcn6122-wifi",
+./package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:43:+	  .data = (void *)ATH11K_HW_QCN6122_HW10,
+./package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:72:+		.hw_rev = ATH11K_HW_QCN6122_HW10,
+./package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:39:+		.hw_rev = ATH11K_HW_QCN6122_HW10,
+./package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:132:+	ATH11K_HW_QCN6122_HW10,
+
+========== ATH11K NSS SUPPORT ==========
+package/nss/nss-tools/tests/nss-status.test.sh:287:# how the driver prints a PDEV with no radio behind it. The QCN6122 carries
+package/nss/nss-tools/tests/nss-status.test.sh:313:	wifili_banner 'ATTACH 1: QCN6122'
+package/nss/nss-tools/tests/nss-status.test.sh:323:	3 "$(run | grep -c -E '^    (IPQ5018|QCN9000|QCN6122)/[0-9]')"
+package/nss/nss-tools/tests/nss-status.test.sh:329:	'QCN6122/0 416957 580775 0' "$(wifili_row QCN6122/0)"
+package/nss/nss-tools/files/nss-dwmac-up:142:    echo "WARN: enable NSS offloading under Wireless drivers in menuconfig (CONFIG_ATH11K_NSS_SUPPORT), then: make package/kernel/mac80211/clean"
+package/nss/nss-tools/files/nss-dwmac-up:174:# Measured on a GL-B3000 whose QCN6122 moved from b00a040 to b00b040: uci
+package/nss/nss-tools/files/nss-status:230:# what a QCN6122 on a GL-B3000 was measured to need; boards running wifili on
+package/nss/nss-tools/files/nss-dwmac.defaults:341:# Firmware memory mode 2 is what the QCN6122 on a GL-B3000 was measured to
+package/nss/nss-tools/files/nss-dwmac.init:367:	# ath11k_nss_setup() fail with -EINVAL ("nss state in default init
+package/nss/nss-tools/files/nss-dwmac-probe:15:# QCN6122 on a GL-B3000 was measured to need for wifili; boards running it on
+package/kernel/mac80211/ath.mk:18:	CONFIG_ATH11K_NSS_SUPPORT \
+package/kernel/mac80211/ath.mk:73:config-$(CONFIG_ATH11K_NSS_SUPPORT) += ATH11K_NSS_SUPPORT
+package/kernel/mac80211/ath.mk:337:  # 'select' inside config ATH11K_NSS_SUPPORT below, NOT here: kmod-mac80211's
+package/kernel/mac80211/ath.mk:339:  # '+ATH11K_NSS_SUPPORT:kmod-qca-nss-drv', and ath11k depends on mac80211, so a
+package/kernel/mac80211/ath.mk:340:  # conditional dependency on ATH11K_NSS_SUPPORT here too would form a kconfig
+package/kernel/mac80211/ath.mk:343:ifdef CONFIG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/ath.mk:348:# up; ath11k_nss_setup() then fails with -EINVAL and the radios stay on the
+package/kernel/mac80211/ath.mk:356:# ath11k_nss_setup() logs "NSS offload support disabled, falling back to
+package/kernel/mac80211/ath.mk:388:       config ATH11K_NSS_SUPPORT
+package/kernel/mac80211/ath.mk:392:               # '+ATH11K_NSS_SUPPORT:kmod-qca-nss-drv' and ath11k depends on
+package/kernel/mac80211/ath.mk:409:               bool "Smaller NSS allocations for 256 MiB IPQ5018/QCN6122 devices"
+package/kernel/mac80211/ath.mk:410:               depends on ATH11K_NSS_SUPPORT
+package/kernel/mac80211/ath.mk:415:                  Only IPQ5018 and QCN6122 with active NSS on the 256M memory
+package/kernel/mac80211/ath.mk:423:               depends on ATH11K_NSS_SUPPORT
+package/kernel/mac80211/ath.mk:436:               # Same recursion constraint as ATH11K_NSS_SUPPORT above: the
+package/kernel/mac80211/files/qca-nss-pbuf.init:91:# sit there. Measured on a Xiaomi AX3000T v2 (256 MiB, IPQ5018 + QCN6122), two
+package/kernel/mac80211/files/qca-nss-pbuf.init:222:      # Measured on a TP-Link EX511 v2 (256 MiB, IPQ5018 + QCN6122),
+package/kernel/mac80211/Makefile:51:# NSS Wi-Fi offload patch sets (applied only with CONFIG_ATH11K_NSS_SUPPORT)
+package/kernel/mac80211/Makefile:53:# What this tree carries on top of that series: the IPQ5018/QCN6122 half of
+package/kernel/mac80211/Makefile:148:	+ATH11K_NSS_SUPPORT:kmod-qca-nss-drv \
+package/kernel/mac80211/Makefile:321:ifdef CONFIG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/Makefile:401:ifdef CONFIG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/Makefile:432:ifdef CONFIG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/Makefile:468:ifdef CONFIG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:55:+	depends on ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:62: config ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:71: ath11k-$(CPTCFG_ATH11K_NSS_SUPPORT) += nss.o
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:91:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:3251: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:3368:@@ -282,6 +333,29 @@ int ath11k_nss_setup(struct ath11k_base *ab);
+package/kernel/mac80211/patches/nss/mesh/0002-ath11k-300-ath11k-nss-mesh-offload-support.patch:3435: #endif /* CPTCFG_ATH11K_NSS_SUPPORT */
+package/kernel/mac80211/patches/nss/subsys/199-001-mac80211-add-nss-support.patch:148:+	depends on ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:37:+config ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:58:+ath11k-$(CPTCFG_ATH11K_NSS_SUPPORT) += nss.o
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2593:+int ath11k_nss_setup(struct ath11k_base *ab)
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2676:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2859:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2879:+int ath11k_nss_setup(struct ath11k_base *ab);
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2957:+static inline int ath11k_nss_setup(struct ath11k_base *ab)
+package/kernel/mac80211/patches/nss/ath11k/199-002-ath11k_nss-add-nss-driver-interface.patch:2972:+#endif /* CPTCFG_ATH11K_NSS_SUPPORT */
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:430:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:441:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:451:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:460:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:477:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/330-ath11k-sync-wds_ast_entry-updates.patch:502:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/236-002-ath11k-extend-ext-vdev-in-NSS-for-dynamic-VLAN-handling.patch:182:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/235-003-ath11k-add-AP_VLAN-vif-support-for-WDS-offload-in-NSS-offload.patch:39: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/235-003-ath11k-add-AP_VLAN-vif-support-for-WDS-offload-in-NSS-offload.patch:557: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:93:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:105:+	ret = ath11k_nss_setup(ab);
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:186:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:196:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:206:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:1087: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/199-003-ath11k-add-nss-support.patch:1215:+ATH11K_NSS_SUPPORT=
+package/kernel/mac80211/patches/nss/ath11k/207-ath11k-Enable-256_512MB-profiles.patch:25:@@ -22,6 +22,20 @@ config ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/207-ath11k-Enable-256_512MB-profiles.patch:350: ATH11K_NSS_SUPPORT=
+package/kernel/mac80211/patches/nss/ath11k/235-002-ath11k-add-support-for-ext-vdev-in-NSS-for-AP_VLAN-vif-handling.patch:779:@@ -337,6 +395,11 @@ static inline int ath11k_nss_setup(struct ath11k_base *ab)
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1408: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1654: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1829: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1869: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1890:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1900:-#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1902:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1926: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1945:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1960:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1975:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:1985:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:2011:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:2059: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/999-900-bss-transition-handling.patch:2356: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:33: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:139:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:466:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:536:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:579:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:595:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:630:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:696:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:722:+#ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss/ath11k/211-002-ath11k-add-WDS-offload-support-on-NSS-offload-for-STA-mode.patch:787:+#endif /* CPTCFG_ATH11K_NSS_SUPPORT */
+package/kernel/mac80211/patches/nss/ath11k/999-931-ath11k-nss-quiesce-wifili-at-server-exit.patch:79: int ath11k_nss_setup(struct ath11k_base *ab)
+package/kernel/mac80211/patches/nss/ath11k/999-931-ath11k-nss-quiesce-wifili-at-server-exit.patch:88: int ath11k_nss_setup(struct ath11k_base *ab);
+package/kernel/mac80211/patches/nss-extra/subsys/999-931-mac80211-make-the-mesh-peerings-again-after-a-hardware-restart.patch:11:(seen with ath11k on IPQ5018/QCN6122, SAE mesh: the peer's replay
+package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:94:+	case ATH11K_HW_QCN6122_HW10:
+package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:95:+		return ATH11K_WIFILI_TARGET_TYPE_QCN6122;
+package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:103:+	case ATH11K_HW_QCN6122_HW10:
+package/kernel/mac80211/patches/nss-extra/ath11k/999-907-ath11k-Enable-NSS-for-ipq5018-qcn6122.patch:113:+#define ATH11K_WIFILI_TARGET_TYPE_QCN6122   30
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9970-ath11k-report-the-tx-rate-that-rate-control-chose.patch:4:On an IPQ5018 AP with a QCN6122 5 GHz radio the station tx rate in
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9970-ath11k-report-the-tx-rate-that-rate-control-chose.patch:62:Tested-on: QCN6122 hw1.0 AHB firmware 0x290b8862 (2024-09-23)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:5:between IPQ8074 and newer SoCs (IPQ5018, QCN6122, WCN6750):
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:8:- On IPQ5018 and QCN6122 (as on WCN6750), fragment destination ring control
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:15:Because ath11k never programmed HAL_REO1_MISC_CTL on IPQ5018/QCN6122,
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9968-ath11k-nss-route-the-REO-hash-buckets-to-SW1.patch:6:their reset values (0x66543210, 0x66666666 on the QCN6122): some of
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:2:Subject: [PATCH] wifi: ath11k: 1024-entry RXDMA buffer ring on QCN6122 in the 256M profile
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:5:ring. On a Xiaomi CR8806 (IPQ5018 + QCN6122, NSS Wi-Fi offload) the
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:6:5 GHz QCN6122 ring runs out under upload bursts: five rounds of iperf3
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:11:Size the ring per radio: 1024 for QCN6122, DP_RXDMA_BUF_RING_SIZE for
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:14:more 4 KiB buffers and cost ~10 MiB of MemAvailable; 1024 on QCN6122
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:25:+/* With the 256M profile, give the 5 GHz QCN6122 radio a 1024-entry RXDMA
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:31:+#define DP_RXDMA_BUF_RING_SIZE_QCN6122	1024
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:33:+	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 ? \
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9901-ath11k-256m-1024-entry-rxdma-ring-on-qcn6122.patch:34:+	 DP_RXDMA_BUF_RING_SIZE_QCN6122 : DP_RXDMA_BUF_RING_SIZE)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-958-ath11k-add-the-rx_desc-ops-999-233-left-out-of-ipq5018_ops.patch:25:ATH11K_HW_QCN6122_HW10, so on a 512M build every radio on the SoC dies;
+package/kernel/mac80211/patches/nss-extra/ath11k/999-958-ath11k-add-the-rx_desc-ops-999-233-left-out-of-ipq5018_ops.patch:43:QCN6122 radio panics the board:
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9967-ath11k-make-the-mesh-peerings-again-after-a-firmware-restart.patch:9:On an Archer AX55 v1 (IPQ5018/QCN6122, SAE mesh to a GL-B3000) the
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9965-ath11k-keep-sends-blocked-until-recovery-sets-the-rings-up.patch:13:On an IPQ5018/QCN6122 AX3000T this reset the board when a user PD was
+package/kernel/mac80211/patches/nss-extra/ath11k/999-997-ath11k-nss-256m-ce-rx-fragment-caches.patch:10:QCN6122, NSS Wi-Fi offload) page_owner put 16-18 MiB on CE RX refills
+package/kernel/mac80211/patches/nss-extra/ath11k/999-975-ath11k-ask-mac80211-for-unique-station-addresses.patch:11:internal radio or on the QCN6122:
+package/kernel/mac80211/patches/nss-extra/ath11k/999-975-ath11k-ask-mac80211-for-unique-station-addresses.patch:17:a board whose QCN6122 shares the Q6, both radios. A client that
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9962-ath11k-disconnect-stations-after-a-firmware-restart.patch:9:the crash - minutes to hours for an idle client. On an IPQ5018/QCN6122
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9964-ath11k-dont-nest-the-irq-disable-of-a-failed-recovery.patch:15:- on the pcic ops (QCN6122, and PCI chips on the reset path),
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9964-ath11k-dont-nest-the-irq-disable-of-a-failed-recovery.patch:22:On an IPQ5018/QCN6122 AX3000T both radios stayed down this way when the
+package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:4:Add an optional profile for IPQ5018 and QCN6122 with the 256M memory
+package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:20:+	bool "Smaller NSS allocations for 256 MiB IPQ5018/QCN6122 devices"
+package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:21:+	depends on ATH11K_NSS_SUPPORT && ATH11K_MEM_PROFILE_256M
+package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:26:+	  Only IPQ5018 and QCN6122 with active NSS use this profile.
+package/kernel/mac80211/patches/nss-extra/ath11k/999-991-ath11k-nss-256m-host-tx-allocations.patch:42:+		ab->hw_rev == ATH11K_HW_QCN6122_HW10);
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9971-ath11k-nss-learn-the-addresses-behind-a-wds-station.patch:39: #ifdef CPTCFG_ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9960-ath11k-never-fail-a-sta_state-down-transition.patch:17:  x0 : 00000000ffffff94    (-ESHUTDOWN; -ENOBUFS = ffffff97 on a zombie QCN6122)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9961-ath11k-quiet-regulatory-skip-during-recovery.patch:11:on every successful recovery (seen on both IPQ5018 and QCN6122, with
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:16:had not run with that. It has since run on the IPQ5018, QCN6122 and
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:20:the buffer ring size, and the 1024-entry RXDMA buffer ring of a QCN6122
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:60:   by default, and now only depends on ATH11K_NSS_SUPPORT;
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:75:@@ -31,20 +31,6 @@ config ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:99: 	bool "Smaller NSS allocations for 256 MiB IPQ5018/QCN6122 devices"
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:100:-	depends on ATH11K_NSS_SUPPORT && ATH11K_MEM_PROFILE_256M
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:101:+	depends on ATH11K_NSS_SUPPORT
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:106:-	  Only IPQ5018 and QCN6122 with active NSS use this profile.
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:107:+	  Only IPQ5018 and QCN6122 with active NSS on the 256M memory
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:238:+	 * QCN6122 and QCN9074 radios. mem_profile=1 brings the 1G row back.
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:380:+	/* not 0: the RXDMA buffer ring of a QCN6122 radio instead */
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:384:+	/* not 0: that pool for a QCN6122 radio instead */
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:419: 		ab->hw_rev == ATH11K_HW_QCN6122_HW10);
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:559:-/* With the 256M profile, give the 5 GHz QCN6122 radio a 1024-entry RXDMA
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:565:-#define DP_RXDMA_BUF_RING_SIZE_QCN6122	1024
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:567:-	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 ? \
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:568:-	 DP_RXDMA_BUF_RING_SIZE_QCN6122 : DP_RXDMA_BUF_RING_SIZE)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:585:+#define DP_PROFILE_QCN6122(ab, field) \
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:586:+	((ab)->hw_rev == ATH11K_HW_QCN6122_HW10 && \
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:589:+#define DP_RXDMA_BUF_RING_SIZE(ab)	DP_PROFILE_QCN6122(ab, rxdma_buf_ring_size)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:590:+#define DP_NSS_RX_SWDESC(ab)		DP_PROFILE_QCN6122(ab, nss_rx_swdesc)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:1048: ATH11K_NSS_SUPPORT=
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:9:On a QCN6122 neither of the two is filled in. The chip is a hybrid-bus
+package/kernel/mac80211/patches/subsys/990-wifi-cfg80211-keep-the-DFS-state-when-a-self-managed-wiphy-applies-its-domain-again.patch:15:Seen on an Archer AX55 v1 (QCN6122) and reported on a Xiaomi AX6000
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:4:Subject: [PATCH ath-next 13/16] wifi: ath11k: add hw ring mask for QCN6122
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:10:Add ring mask for QCN6122 and register them in hw params.
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:28: 		.qmi_service_ins_id = ATH11K_QMI_WLFW_SERVICE_INS_ID_V01_QCN6122,
+package/kernel/mac80211/patches/ath11k/956-wifi-ath11k-only-spare-the-wake-CE-on-chips-that-can-suspend.patch:21:QCN6122, once per QCN6122 recovery.
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:4:Subject: [PATCH ath-next 15/16] wifi: ath11k: add multipd support for QCN6122
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:10:IPQ5018/QCN6122 boards follow the multi PD (protection domains)
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:15:The IPQ5018 platform can come with one or two optional QCN6122 wifi
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:17:added to the QMI service instance ID so the QCN6122 firmware knows which
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:20:On IPQ5018/QCN6122 boards, the default mapping is as follows:
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:25:Root PD +---> User PD 2 ----> QCN6122 5G/6G Radio on PCIE1
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:42:+	case ATH11K_HW_QCN6122_HW10:
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:4:Subject: [PATCH ath-next 14/16] wifi: ath11k: update hif and pci ops for QCN6122
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:10:Add HIF and PCI ops for QCN6122. QCN6122 by default uses DP window 3.
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:72:+	case ATH11K_HW_QCN6122_HW10:
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:4:Subject: [PATCH ath-next 12/16] wifi: ath11k: add hal regs for QCN6122
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:10:Add HAL changes required to support QCN6122. While offsets for QCN6122
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:11:are similar to those of WCN6750, QCN6122 does not support shadow regs
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:12:and the PCIE PCS/Serdes tuning register offsets do not apply to QCN6122.
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:29: 		.qmi_service_ins_id = ATH11K_QMI_WLFW_SERVICE_INS_ID_V01_QCN6122,
+package/kernel/mac80211/patches/ath11k/958-wifi-ath11k-dont-free-a-registered-hw-when-restart-fails.patch:14:faults as well. On an IPQ5018/QCN6122 AX3000T a second root-PD crash during
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:4:Subject: [PATCH ath-next 16/16] wifi: ath11k: add QCN6122 device support
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:10:QCN6122 is a 2x2 11AX PCIe based chipset, but it is attached to the WPSS
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:15:Q6 firmware segments for QCN6122 are contained within the multi-PD
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:17:QCN6122 radio present runs in its own user PD which the ath11k driver
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:24:The QCN6122 chip supports STA, AP, and MESH modes.
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:43:+	  .data = (void *)ATH11K_HW_QCN6122_HW10,
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:72:+		.hw_rev = ATH11K_HW_QCN6122_HW10,
+package/kernel/mac80211/patches/ath11k/953-wifi-ath11k-clamp-regulatory-rule-bandwidth-to-range.patch:26:Found on a TP-Link EX511 v2 (IPQ5018 + QCN6122). The vendor board files
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:4:Subject: [PATCH ath-next 11/16] wifi: ath11k: add hw params for QCN6122
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:10:Add QCN6122 platform support.
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:12:QCN6122 is a PCIe based solution that is attached to and enumerated
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:19:As such, QCN6122 is a hybrid bus type device and follows the same
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:39:+		.hw_rev = ATH11K_HW_QCN6122_HW10,
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:42:+			.dir = "QCN6122/hw1.0",
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:51:+		.qmi_service_ins_id = ATH11K_QMI_WLFW_SERVICE_INS_ID_V01_QCN6122,
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:132:+	ATH11K_HW_QCN6122_HW10,
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:142:+#define ATH11K_QMI_WLFW_SERVICE_INS_ID_V01_QCN6122	0x40
+package/kernel/mac80211/patches/ath11k/955-wifi-ath11k-tear-down-QMI-when-ahb-probe-fails-after-core-init.patch:37:Found while reading a crash report from an IPQ5018 board whose QCN6122
+package/kernel/mac80211/patches/ath11k/957-wifi-ath11k-free-the-rx-monitor-dst-and-desc-rings.patch:12:restart left behind on an IPQ5018/QCN6122 AX3000T (104 KiB per root-PD
+package/kernel/mac80211/patches/ath11k/947-wifi-ath11k-fix-rssi-station-dump-for-IPQ5018-and-QC.patch:4:Subject: [PATCH] wifi: ath11k: fix rssi station dump for IPQ5018 and QCN6122
+package/kernel/mac80211/patches/ath11k/947-wifi-ath11k-fix-rssi-station-dump-for-IPQ5018-and-QC.patch:7:QCN9074") didn't account for IPQ5018 and QCN6122 WiFi card that are
+package/kernel/mac80211/patches/ath11k/913-wifi-ath11k-add-ability-to-set-bdf-and-m3-dump-memory-addresses.patch:13:required for IPQ5018/QCN6122 multi-PD firmware and functioning WiFi
+package/firmware/ipq-wifi/Makefile:218:  $(if $(filter $(suffix $(1)),.QCN6122 .qcn6122),\
+package/firmware/ipq-wifi/Makefile:219:    $(call ipq-wifi-install-ath11-one-to,$(1),$(2),QCN6122/hw1.0),\
+package/firmware/ath11k-firmware/Makefile:67:  TITLE:=IPQ5018/QCN6122 ath11k firmware
+package/firmware/ath11k-firmware/Makefile:119:		$(BUILD_DIR)/$(ATH11K_LEGACY_FW_SUBDIR)/ath11k-firmware/IPQ5018_QCN6122_QCN6122/hw1.0/2.7.0.1/WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1/*.* \
+package/firmware/ath11k-firmware/Makefile:123:	$(INSTALL_DIR) $(1)/lib/firmware/ath11k/QCN6122/hw1.0
+package/firmware/ath11k-firmware/Makefile:125:		$(BUILD_DIR)/$(ATH11K_LEGACY_FW_SUBDIR)/ath11k-firmware/IPQ5018_QCN6122_QCN6122/hw1.0/2.7.0.1/WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1/qcn6122/*.* \
+package/firmware/ath11k-firmware/Makefile:126:		$(1)/lib/firmware/ath11k/QCN6122/hw1.0/
+package/firmware/ath11k-firmware/Makefile:127:	$(LN) ./m3_fw.mdt $(1)/lib/firmware/ath11k/QCN6122/hw1.0/m3_fw.mbn
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:317:	/* QCN6122 on PCIe1 as user PD 2, reset on GPIO18 */
+target/linux/qualcommax/dts/ipq5018-exigo-hub-d50-5g.dts:450:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:425: * Same values as the stock device tree (fdt mp03.3): the QCN6122 sits on
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:446:/* QCN6122, 6 GHz */
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:638: * The QCN6122 sits on user PD 2 behind PCIe1, with its reset on GPIO 18:
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:291:	/* QCN6122 on PCIe1 as user PD 2, reset on GPIO27 (stock mp02.1) */
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:3: * IPQ5018 SoC device tree source extension for QCN6122 wifi
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:7: * QCN6122 nodes left disabled. On the single-PD WLAN.HK.2.6.0.1 image the
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:369:	/* QCN6122 radio on PCIe1, user PD 2, reset on GPIO27 */
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:403:/* 256 MB board: NSS heap 8 MiB, as on the other QCN6122 256 MB boards */
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:448:/* the second QCN6122 instance keeps its BDF and M3 dump above 0x4e000000 */
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:454: * The QCN6122 is wired to the second instance: the stock device tree
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:6: * integrated IPQ5018 2.4 GHz and external QCN6122 5 GHz radios.
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:525:/* QCN6122 uses bank 0 directly; keep it out of the generic MSI pool. */
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:531: * QCN6122 is managed by WCSS multi-PD firmware. Linux leaves PCIe0 at the
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:550: * The integrated radio uses user-PD1. QCN6122 uses user-PD2, with GPIO15
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:10: * Include QCN6122 DTSI for the 5GHz radio protection domain definitions.
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:12: * "QUALCOM QCN 6102 001 JE437HXZ"). Stock firmware uses QCN6122 paths
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:14: * shared/compatible between QCN6102 and QCN6122. DTSI retained accordingly.
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:597: * 001 JE437HXZ"). Stock firmware treats it as a QCN6122 throughout.
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:599: * the ones the other in-tree QCN6122 boards use.
+target/linux/qualcommax/dts/ipq5018-redmi-ax5400.dts:493:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:346: * This tree uses the multi-PD ath11k binding: enabling the QCN6122 here
+target/linux/qualcommax/dts/ipq5018-mr5500.dts:316:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-magic-bx54-eu.dts:369: * IPQ5018 2.4 GHz. No QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:5: * PCIe0 for 5 GHz instead of the QCN6122.
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:297:/* 2.4 GHz: the integrated radio. No QCN6122 on this board: the multi-PD
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:60:		 * Multi-PD Q6 layout used by the target QCN6122 firmware.
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:347:/* QCN6122 user-PD2 is assigned to PCIe1 by the RAX3000Q boot arguments. */
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:390:	/* QCN6122 multi-PD memory regions are assigned to the radio nodes. */
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:575:	/* QCN6122 5GHz */
+target/linux/qualcommax/dts/ipq5018-re700x.dts:265:	 * QCN6122): PCIE1, reset gpio27 - a board-specific override of the
+target/linux/qualcommax/dts/ipq5018-re700x.dts:266:	 * firmware UPD2 default gpio18. This is what lets the QCN6122 userpd
+target/linux/qualcommax/dts/ipq5018-re700x.dts:290:	 * QCN6122 5 GHz. Uses the canonical OpenWrt PD2 memory layout
+target/linux/qualcommax/dts/ipq5018-ax6000.dts:563:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:293:	/* QCN6122 on PCIe1 as user PD 2, reset on GPIO18 */
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:418:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122, as on the GL-B3000 */
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:427:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122, as on the GL-B3000 */
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:311:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122 (reported working by LS3434) */
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:319:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122 (reported working by LS3434) */
+target/linux/qualcommax/dts/ipq5018-q6-fixed-mem.dtsi:4: * region when it runs alone (no QCN6122 on the same Q6). The layout is the
+target/linux/qualcommax/dts/ipq5018-q6-fixed-mem.dtsi:10: * Boards with a QCN6122, and the NSS boards with a PCIe radio, use
+target/linux/qualcommax/dts/ipq5018-mx5500.dts:172:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-spnmx56.dts:179:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/dts/ipq5018-ax850.dts:388:	/* no QCN6122 on this board: the multi-PD WLAN.HK.2.7.0.1 image with only user PD 1 started, see ipq5018-qcn6122.dtsi */
+target/linux/qualcommax/patches-6.18/0813-remoteproc-qcom_q6v5_wcss_sec-support-passing-v1-boo.patch:9:internal (IPQ5018) and external wifi radios (such as QCN6122).
+target/linux/qualcommax/patches-6.18/0813-remoteproc-qcom_q6v5_wcss_sec-support-passing-v1-boo.patch:28:On IPQ5018/QCN6122 boards, the default mapping is as follows:
+target/linux/qualcommax/patches-6.18/0813-remoteproc-qcom_q6v5_wcss_sec-support-passing-v1-boo.patch:33:Root PD +---> UPD2 ----> QCN6122 5G/6G Radio on PCIE1
+target/linux/qualcommax/patches-6.18/0192-firmware-qcom-scm-add-support-for-setting-internal-wifi-power-mode.patch:17:or two IPQ5018-specific QCN6122 WiFi companion chips).
+target/linux/qualcommax/patches-6.18/0816-arm64-dts-qcom-ipq5018-add-wifi-support.patch:6:QCN6122 is a PCIe based wifi solution specific to the IPQ5018 platform which 
+target/linux/qualcommax/patches-6.18/0816-arm64-dts-qcom-ipq5018-add-wifi-support.patch:7:comes optinally packed with 1 or 2 QCN6122 chips or with an external 
+target/linux/qualcommax/patches-6.18/0816-arm64-dts-qcom-ipq5018-add-wifi-support.patch:10:As such, add wifi nodes for both IPQ5018 and QCN6122.
+target/linux/qualcommax/ipq50xx/base-files/etc/hotplug.d/firmware/11-ath11k-caldata:164:"ath11k/QCN6122/hw1.0/cal-ahb-b00a040.wifi.bin")
+target/linux/qualcommax/ipq50xx/base-files/etc/hotplug.d/firmware/11-ath11k-caldata:294:"ath11k/QCN6122/hw1.0/cal-ahb-b00b040.wifi.bin")
+target/linux/generic/pending-6.18/830-04-remoteproc-qcom-wcss-sec-add-split-firmware-support.patch:7:of bringing up WCSS. For IPQ5018 and QCN6122, multiple firmware files are

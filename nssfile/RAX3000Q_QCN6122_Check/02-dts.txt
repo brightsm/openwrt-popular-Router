@@ -1,0 +1,347 @@
+========== QCN6122 DTS ==========
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:327:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v3";
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:328:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:337:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v3";
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:338:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:342:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-exigo-hub-d50-5g.dts:451:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:138:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:143:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:148:		q6_region_qcn6122_2: q6-region-qcn6122-2@4e600000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:153:		m3_dump_qcn6122_2: m3-dump-qcn6122-2@4f300000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:395:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:403:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:405:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:414:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:416:	memory-region = <&q6_region_qcn6122_2>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_2>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:39:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:44:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:419:			qcom,ath11k-calibration-variant = "Netgear-WAX630E";
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:442:	qcom,ath11k-calibration-variant = "Netgear-WAX630E";
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:443:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:451:	qcom,ath11k-calibration-variant = "Netgear-WAX630E";
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:452:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:454:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:70:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:75:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:659:	qcom,ath11k-calibration-variant = "Xiaomi-Mi-Router-AX3000T-v2";
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:660:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:667:	qcom,ath11k-calibration-variant = "Xiaomi-Mi-Router-AX3000T-v2";
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:668:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:670:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-t5400.dts:385:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:16:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:21:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:301:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:310:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:314:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-archer-ax53-v2.dts:13:	qcom,ath11k-calibration-variant = "TP-Link-Archer-AX53-v2";
+target/linux/qualcommax/dts/ipq5018-archer-ax53-v2.dts:17:	qcom,ath11k-calibration-variant = "TP-Link-Archer-AX53-v2";
+target/linux/qualcommax/dts/ipq6018-rbx350.dtsi:271:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gs2.dts:25:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gs2.dts:30:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:159:	wifi1: wifi@b00a040 {
+target/linux/qualcommax/dts/ipq6000-glinet.dtsi:293:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:14:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:19:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:387:	qcom,ath11k-calibration-variant = "Xiaomi-CR8806";
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:388:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:395:	qcom,ath11k-calibration-variant = "Xiaomi-CR8806";
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:396:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:399:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:29:		q6_region_qcn6122_2: q6-region-qcn6122-2@4e600000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:34:		m3_dump_qcn6122_2: m3-dump-qcn6122-2@4f300000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:112:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:120:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:122:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:131:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:133:	memory-region = <&q6_region_qcn6122_2>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_2>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:171:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:179:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:181:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:444:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:463:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-xiaomi-ra80.dts:44:	qcom,ath11k-calibration-variant = "Xiaomi-AX3000";
+target/linux/qualcommax/dts/ipq5018-xiaomi-ra80.dts:48:	qcom,ath11k-calibration-variant = "Xiaomi-AX3000";
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:176:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:189:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:111:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:116:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:384:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:132:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:137:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:563:	qcom,ath11k-calibration-variant = "Cudy-P5";
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:564:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:572:	qcom,ath11k-calibration-variant = "Cudy-P5";
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:573:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:575:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:342:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:353:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:345:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:356:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:361:	/*memory-region = <&q6_region_qcn6122_2>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_2>;*/
+target/linux/qualcommax/dts/ipq6000-360v6.dts:225:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq8071-mf269.dts:466:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gst2.dts:16:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gst2.dts:21:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-unifi-6-pro.dts:316:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:379:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:389:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:399:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq6000-mr7350.dts:433:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:187:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:192:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:543:	qcom,ath11k-calibration-variant = "TP-Link-EX511-v2";
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:544:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:642:	qcom,ath11k-calibration-variant = "TP-Link-EX511-v2";
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:643:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:645:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-redmi-ax5400.dts:494:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:120:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:125:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:387:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:397:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:399:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq6010-wax214.dts:181:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:101:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:106:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:442:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:449:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:451:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:361:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:371:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mr5500.dts:317:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-archer-ax58-v2.dts:13:	qcom,ath11k-calibration-variant = "TP-Link-Archer-AX58-v2";
+target/linux/qualcommax/dts/ipq5018-archer-ax58-v2.dts:17:	qcom,ath11k-calibration-variant = "TP-Link-Archer-AX58-v2";
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:25:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:30:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:334:	qcom,ath11k-calibration-variant = "Ruijie-RG-MA3063";
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:335:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:342:	qcom,ath11k-calibration-variant = "Ruijie-RG-MA3063";
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:343:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:346:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq6000-link.dtsi:120:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-bx54-eu.dts:378:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:71:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:76:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:401:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:410:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:412:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-eap650-outdoor-v1.dts:325:			qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-eap650-outdoor-v1.dts:340:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-nx30.dts:11:	qcom,ath11k-calibration-variant = "H3C-Magic-NX30";
+target/linux/qualcommax/dts/ipq5018-magic-nx30.dts:15:	qcom,ath11k-calibration-variant = "H3C-Magic-NX30";
+target/linux/qualcommax/dts/ipq6000-re-ss-01.dts:232:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:304:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:330:			qcom,ath11k-fw-memory-mode = <0>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:67:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:72:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:490:	qcom,ath11k-calibration-variant = "CMCC-RAX3000Q";
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:492:	// qcom,ath11k-fw-memory-mode = <0>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:497:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:510:	qcom,ath11k-calibration-variant = "CMCC-RAX3000Q";
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:512:	// qcom,ath11k-fw-memory-mode = <0>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:517:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:520:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq8070-cax1800.dts:320:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq6010-dr6018s.dts:396:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:163:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:168:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:570:	qcom,ath11k-calibration-variant = "TP-Link-MX515v";
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:571:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:579:	qcom,ath11k-calibration-variant = "TP-Link-MX515v";
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:580:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:582:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:282:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:303:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq6018-fap650.dts:336:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq6018-mr7500.dts:557:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-ax6000.dts:564:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq8071-ax3600.dtsi:313:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq8174-mx4200v1.dts:48:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:303:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v2";
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:304:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:313:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v2";
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:314:	qcom,ath11k-fw-memory-mode = <2>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:318:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:32:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:37:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:418:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122, as on the GL-B3000 */
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:427:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122, as on the GL-B3000 */
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:429:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq8070-rm2-6.dts:309:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:62:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:67:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:311:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122 (reported working by LS3434) */
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:319:	qcom,ath11k-fw-memory-mode = <2>; /* wifili needs mode 2 on the QCN6122 (reported working by LS3434) */
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:321:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:79:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-ax830.dts:84:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-ax830.dts:381:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:389:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:391:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:117:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:122:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:473:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:481:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:484:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-mx5500.dts:173:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq6000-ap120c-ax.dts:406:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:80:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:85:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:405:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:416:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:418:	memory-region = <&q6_region_qcn6122_1>, <&q6_region_ipq5018>, <&m3_dump_qcn6122_1>;
+target/linux/qualcommax/dts/ipq5018-spnmx56.dts:180:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-ax850.dts:389:	qcom,ath11k-fw-memory-mode = <1>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v1.dts:13:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v1";
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v1.dts:17:	qcom,ath11k-calibration-variant = "H3C-Magic-RC3000-v1";
+target/linux/qualcommax/dts/ipq6010-xe3-4.dts:166:			qcom,ath11k-fw-memory-mode = <0>;
+
+========== WCSS AND USERPD ==========
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:316:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:318:	boot-args = <0x2 4 2 18 0 0>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:326:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:336:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-exigo-hub-d50-5g.dts:448:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:393:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:401:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:412:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:428:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:429:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:441:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:450:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:639: * the stock device tree carries boot-args = <0x02 0x04 0x02 0x12 0x00 0x00>.
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:641:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:642:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:658:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:666:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-t5400.dts:375:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-t5400.dts:383:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:290:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:292:	boot-args = <0x2 4 2 27 0 0>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:300:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:309:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gs2.dts:19:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:368:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:370:	boot-args = </*       type:	*/ 0x2 /* PCIE1	*/
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:386:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:394:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:110:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:118:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:129:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:155:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:158:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:169:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:177:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:442:	qcom,userpd-subsys-name = "q6v5_wcss_userpd1";
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:455: * enables wifi2@/userpd3 and leaves wifi1@/userpd2 disabled.
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:461:	qcom,userpd-subsys-name = "q6v5_wcss_userpd3";
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:160:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:163:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:187:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:369:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:370:	boot-args = <0x2 4 2 18 0 0>; /* pcie:1, len:4, updid:2, reset:gpio18 */
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:374:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:381:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:553:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:555:	boot-args = <0x1 4 2 15 0 0>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:562:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:571:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:323:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:328:	boot-args = </*       type: */ 0x2 /* PCIE1 */
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:351:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:337:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:343:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-pz-l8.dts:354:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000gst2.dts:10:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-unifi-6-pro.dts:306:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-unifi-6-pro.dts:314:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:387:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:397:	qcom,userpd-subsys-name = "q6v5_wcss_userpd3";
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:542:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:569: * without boot-args it expects the radio on UPD ID 3 instead, wlan1 never
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:582: * (boot-args = <0x01 0x04 0x02 0x0f 0x00 0x00>) and what linksys,mx2000 and
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:586:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:587:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:641:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-redmi-ax5400.dts:491:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:378:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:379:	boot-args = <0x2 4 2 18 0 0>; /* pcie:1, len:4, updid:2, reset:gpio18 */
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:385:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:395:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:429:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:430:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:441:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:448:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:350:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:353:	boot-args = <0x2 0x4 0x2 0x1b 0x0 0x0>;
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:360:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mr80x-v2.dts:370:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mr5500.dts:314:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:325:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:333:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:341:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-bx54-eu.dts:376:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:382:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:387:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:399:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:408:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-eap650-outdoor-v1.dts:330:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-eap650-outdoor-v1.dts:338:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:293:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-magic-nx54.dts:302:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:389:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:391:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:395:	boot-args = </*       type: */ 0x2 /* PCIE1 */
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:412:			"wcss_aon_reset",
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:413:			"wcss_reset",
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:487:	qcom,userpd-subsys-name = "q6v5_wcss_userpd1";
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:507:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:560:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:562:	boot-args = <0x1 4 2 15 0 0>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:569:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:578:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:260:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-re700x.dts:262:	 * Stock boot-args, decoded from the stock FIT config@mp02.1 DTB.
+target/linux/qualcommax/dts/ipq5018-re700x.dts:266:	 * firmware UPD2 default gpio18. This is what lets the QCN6122 userpd
+target/linux/qualcommax/dts/ipq5018-re700x.dts:269:	boot-args = <1 4 3 15 0 0  2 4 2 27 0 0>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:292:	 * q6v5_wcss boot-args above, which put UPD2 on PCIE1 with reset
+target/linux/qualcommax/dts/ipq5018-re700x.dts:293:	 * GPIO 27. This combination lets the userpd finish init and keeps
+target/linux/qualcommax/dts/ipq5018-re700x.dts:301:	qcom,userpd-subsys-name = "q6v5_wcss_userpd2";
+target/linux/qualcommax/dts/ipq5018-ax6000.dts:561:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:292:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:294:	boot-args = <0x2 4 2 18 0 0>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:302:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:312:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:399:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:402:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:416:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:425:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:298:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:299:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:309:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:317:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:367:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-ax830.dts:368:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-ax830.dts:379:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:387:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:460:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:461:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:472:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:480:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-mx5500.dts:170:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:391:&q6v5_wcss {
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:392:	boot-args = <
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:403:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:414:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-spnmx56.dts:177:	qcom,rproc = <&q6v5_wcss>;
+target/linux/qualcommax/dts/ipq5018-ax850.dts:386:	qcom,rproc = <&q6v5_wcss>;

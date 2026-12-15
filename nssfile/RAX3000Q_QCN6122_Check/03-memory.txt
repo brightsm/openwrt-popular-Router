@@ -1,0 +1,131 @@
+========== MEMORY REGIONS ==========
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:20:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:25:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v3.dts:347:&nss_region {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:138:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:139:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:143:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-scr50axe.dts:144:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:39:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:40:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:44:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wax630e.dts:45:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:70:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:71:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:75:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:76:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-mi-router-ax3000t-v2.dts:87:&nss_region {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:16:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:17:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:21:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:22:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-magic-mp02.dtsi:319:&nss_region {
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:15:		q6_region_ipq5018: q6-region-ipq5018@4c400000 {
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:16:			reg = <0x0 0x4c400000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:20:		m3_dump_ipq5018: m3-dump-ipq5018@4d100000 {
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:21:			reg = <0x0 0x4d100000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-qcn6122.dtsi:28:	reg = <0x0 0x4b000000 0x0 0x1400000>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:14:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:15:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:19:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:20:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-cr880x.dtsi:404:&nss_region {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:20:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx6200.dts:25:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:20:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx2000.dts:25:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:445:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5018-gl-x2000.dts:450:	reg = <0x0 0x4b000000 0x0 0x4d00000>;
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:177:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:190:	qcom,bdf-addr = <0x4d100000>;
+target/linux/qualcommax/dts/ipq5018-mr2000.dts:191:	qcom,m3-dump-addr = <0x4df00000>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:111:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:112:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:116:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wrc-x3000.dtsi:117:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:132:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:133:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:137:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:138:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-cudy-p5.dts:148:&nss_region {
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:343:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:354:	qcom,bdf-addr = <0x4d100000>;
+target/linux/qualcommax/dts/ipq5018-rax3000q.dts:355:	qcom,m3-dump-addr = <0x4df00000>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:371:	reg = <0x0 0x4b000000 0x0 0x4d00000>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:380:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5018-dr5018s.dts:390:	qcom,m3-dump-addr = <0x4df00000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:187:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:188:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:192:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:193:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ex511-v2.dts:211:&nss_region {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:120:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:121:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:125:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wn-dax3000gr.dts:126:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:101:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:102:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:106:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:107:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-tplink-ax5x-256m.dtsi:117:&nss_region {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:25:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:26:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:30:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:31:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-rg-ma3063.dts:350:&nss_region {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:71:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:72:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:76:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mr3000d-ci.dts:77:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:65:		 * Q6 window: 0x4b000000..0x4dffffff.
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:67:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:68:			reg = <0x0 0x4d200000 0x0 0x00d00000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:72:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:73:			reg = <0x0 0x4df00000 0x0 0x00100000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:361:&nss_region {
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:493:	// qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:494:	// qcom,caldb-addr = <0x4d200000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:498:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:518:	qcom,bdf-addr = <0x4d100000>;
+target/linux/qualcommax/dts/ipq5000-rax3000q.dts:519:	qcom,m3-dump-addr = <0x4df00000>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:163:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:164:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:168:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-mx515v-v1.dts:169:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:283:	qcom,bdf-addr = <0x4c400000>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:291:	 * (bdf 0x4d100000 / m3-dump 0x4df00000) and the stock-derived
+target/linux/qualcommax/dts/ipq5018-re700x.dts:304:	qcom,bdf-addr = <0x4d100000>;
+target/linux/qualcommax/dts/ipq5018-re700x.dts:305:	qcom,m3-dump-addr = <0x4df00000>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:19:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:20:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:24:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:25:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-magic-rc3000-v2.dts:323:&nss_region {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:32:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:33:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:37:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-fritzbox-4050.dts:38:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:62:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:63:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:67:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-gl-b3000.dts:68:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:79:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-ax830.dts:80:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-ax830.dts:84:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-ax830.dts:85:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:117:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:118:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:122:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-archer-ax55-v1.dts:123:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:80:		q6_region_qcn6122_1: q6-region-qcn6122-1@4d200000 {
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:81:			reg = <0x0 0x4d200000 0x0 0xd00000>;
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:85:		m3_dump_qcn6122_1: m3-dump-qcn6122-1@4df00000 {
+target/linux/qualcommax/dts/ipq5018-wpx8324.dts:86:			reg = <0x0 0x4df00000 0x0 0x100000>;
+target/linux/qualcommax/files/arch/arm64/boot/dts/qcom/ipq5018-nss.dtsi:18:		memory-region = <&nss_region>;
+target/linux/qualcommax/files/arch/arm64/boot/dts/qcom/ipq8074-512m.dtsi:8:	reg = <0x0 0x4b000000 0x0 0x3700000>;

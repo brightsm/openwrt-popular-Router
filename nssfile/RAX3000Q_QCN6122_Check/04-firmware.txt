@@ -1,0 +1,57 @@
+========== FIRMWARE PACKAGE ==========
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:14:but omitted it for both ipq5018_regs and qcn6122_regs (left as 0).
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:27:1. Setting .hal_reo1_misc_ctl = 0x000005d8 in ipq5018_regs and qcn6122_regs.
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9969-ath11k-nss-route-fragments-to-SW1.patch:62:@@ -3319,6 +3328,9 @@ const struct ath11k_hw_regs qcn6122_regs
+package/kernel/mac80211/patches/nss-extra/ath11k/999-975-ath11k-ask-mac80211-for-unique-station-addresses.patch:10:The IPQ5018 firmware (WLAN.HK.2.7.0.1) does not take that, on the
+package/kernel/mac80211/patches/nss-extra/ath11k/999-9962-ath11k-disconnect-stations-after-a-firmware-restart.patch:17:WLAN.HK.2.7.0.1-01744 ignores it (tested with and without
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:160:+ * its own now: the pool and the ring need not move together. The _qcn6122
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:211:+		.rxdma_buf_ring_size_qcn6122 = 1024,
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:213:+		.nss_rx_swdesc_qcn6122 = 3072,
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:381:+	u32 rxdma_buf_ring_size_qcn6122;
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:385:+	u32 nss_rx_swdesc_qcn6122;
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:587:+	 (ab)->mem_profile->field##_qcn6122 ? \
+package/kernel/mac80211/patches/nss-extra/ath11k/999-998-ath11k-pick-the-memory-profile-at-run-time.patch:588:+	 (ab)->mem_profile->field##_qcn6122 : (ab)->mem_profile->field)
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:13:it. And ath11k_ahb_hif_ops_qcn6122 has no .get_window_offset, so
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:34:+ * ath11k_ahb_config_static_window_qcn6122()), so the offsets handed to it
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:40:+static u32 ath11k_ahb_get_window_offset_qcn6122(struct ath11k_base *ab,
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:51: static const struct ath11k_hif_ops ath11k_ahb_hif_ops_qcn6122 = {
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:57: 	.config_static_window = ath11k_ahb_config_static_window_qcn6122,
+package/kernel/mac80211/patches/nss-extra/ath11k/999-957-ath11k-nss-give-the-hybrid-bus-radio-its-BAR.patch:58:+	.get_window_offset = ath11k_ahb_get_window_offset_qcn6122,
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-13-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:25:+		.ring_mask = &ath11k_hw_ring_mask_qcn6122,
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:27: 		.regs = &qcn6122_regs,
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:35:+const struct ath11k_hw_ring_mask ath11k_hw_ring_mask_qcn6122 = {
+package/kernel/mac80211/patches/ath11k/922-wifi-ath11k-add-hw-ring-mask-for-qcn6122.patch:81:+extern const struct ath11k_hw_ring_mask ath11k_hw_ring_mask_qcn6122;
+package/kernel/mac80211/patches/ath11k/915-wifi-ath11k-power-up-userpd.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-8-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/956-wifi-ath11k-only-spare-the-wake-CE-on-chips-that-can-suspend.patch:8:both AHB-attached users of these helpers (wcn6750 and qcn6122).
+package/kernel/mac80211/patches/ath11k/924-wifi-ath11k-add-multipd-support-for-qcn6122.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-15-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-14-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:28:+static void ath11k_ahb_config_static_window_qcn6122(struct ath11k_base *ab)
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:47:+static const struct ath11k_hif_ops ath11k_ahb_hif_ops_qcn6122 = {
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:62:+	.config_static_window = ath11k_ahb_config_static_window_qcn6122,
+package/kernel/mac80211/patches/ath11k/923-wifi-ath11k-update-hif-and-pci-ops-for-qcn6122.patch:73:+		hif_ops = &ath11k_ahb_hif_ops_qcn6122;
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-12-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:28:+		.regs = &qcn6122_regs,
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:38:+const struct ath11k_hw_regs qcn6122_regs = {
+package/kernel/mac80211/patches/ath11k/921-wifi-ath11k-add-hal-regs-for-qcn6122.patch:122:+extern const struct ath11k_hw_regs qcn6122_regs;
+package/kernel/mac80211/patches/ath11k/912-wifi-ath11k-add-support-for-loading-m3-mbn-firmware.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-4-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/914-wifi-ath11k-register-userpd-interrupts-and-smem-entries.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-7-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-16-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:28:connected with firmware WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1
+package/kernel/mac80211/patches/ath11k/925-wifi-ath11k-add-qcn6122-device-support.patch:42:+	{ .compatible = "qcom,qcn6122-wifi",
+package/kernel/mac80211/patches/ath11k/916-wifi-ath11k-power-down-userpd.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-9-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-11-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:23:Link: https://git.codelinaro.org/clo/qsdk/oss/system/feeds/wlan-open/-/blob/NHSS.QSDK.12.4.5.r2/mac80211/patches/232-ath11k-qcn6122-support.patch
+package/kernel/mac80211/patches/ath11k/920-wifi-ath11k-add-hw-params-for-qcn6122.patch:40:+		.name = "qcn6122 hw1.0",
+package/kernel/mac80211/patches/ath11k/950-wifi-ath11k-implement-CE-interrupt-enable-disable-for-AHB.patch:57: static const struct ath11k_hif_ops ath11k_ahb_hif_ops_qcn6122 = {
+package/kernel/mac80211/patches/ath11k/911-wifi-ath11k-register-root-pd-rproc-notifier.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-3-ca1168c321a2@outlook.com>
+package/kernel/mac80211/patches/ath11k/913-wifi-ath11k-add-ability-to-set-bdf-and-m3-dump-memory-addresses.patch:8:Message-Id: <20260917-ipq5018-qcn6122-mpd-v1-5-ca1168c321a2@outlook.com>
+package/firmware/ipq-wifi/Makefile:218:  $(if $(filter $(suffix $(1)),.QCN6122 .qcn6122),\
+package/firmware/ath11k-firmware/Makefile:65:define Package/ath11k-firmware-ipq5018-qcn6122
+package/firmware/ath11k-firmware/Makefile:116:define Package/ath11k-firmware-ipq5018-qcn6122/install
+package/firmware/ath11k-firmware/Makefile:119:		$(BUILD_DIR)/$(ATH11K_LEGACY_FW_SUBDIR)/ath11k-firmware/IPQ5018_QCN6122_QCN6122/hw1.0/2.7.0.1/WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1/*.* \
+package/firmware/ath11k-firmware/Makefile:125:		$(BUILD_DIR)/$(ATH11K_LEGACY_FW_SUBDIR)/ath11k-firmware/IPQ5018_QCN6122_QCN6122/hw1.0/2.7.0.1/WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1/qcn6122/*.* \
+package/firmware/ath11k-firmware/Makefile:152:$(eval $(call BuildPackage,ath11k-firmware-ipq5018-qcn6122))
+package/firmware/linux-firmware/qca_ath11k.mk:1:# Same files as ath11k-firmware-ipq5018-qcn6122, the multi-PD 2.7.0.1 image
+package/firmware/linux-firmware/qca_ath11k.mk:2:# the boards that include ipq5018-qcn6122.dtsi need: this single-PD image
+package/firmware/linux-firmware/qca_ath11k.mk:7:  CONFLICTS:=ath11k-firmware-ipq5018-qcn6122
